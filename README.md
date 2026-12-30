@@ -1,7 +1,7 @@
 ```elixir
 defmodule NandoFarias do
   @moduledoc """
-  # Hello, friend.
+  Control can sometimes be an illusion... - eps2.5_h4ndshake.sme
   """
 
   def hello do
