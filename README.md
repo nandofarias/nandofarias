@@ -1,9 +1,7 @@
-# Hello, friend.
-
 ```elixir
 defmodule NandoFarias do
   @moduledoc """
-  Follow me on twitter: @nandofarias
+  # Hello, friend.
   """
 
   def hello do
